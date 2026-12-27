@@ -851,3 +851,29 @@ return {
   "ჰო": L("yeah", ["yeah"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "თბილისში": { en: "in Tbilisi", match: ["in tbilisi"] },
+  "ავტობუსში": { en: "on the bus", match: ["on the bus"] },
+  "ბაზარში": { en: "to the market", match: ["the market"] },
+  "წადი": { en: "go!", match: ["go"] },
+  "გვინდა": { en: "we want, we need", match: ["we need"] },
+  "იყიდო": { en: "(don't) buy", match: ["buy"] },
+  "გნახავ": { en: "I'll see you", match: ["see", "you"] },
+  "მუზეუმში": { en: "to the museum", match: ["the museum"] },
+  "დავრჩები": { en: "I'll stay", match: [] },
+  "საყვარელო": { en: "darling, dear", match: ["dear"] },
+  "ამბობს": { en: "(he, she) says", match: ["says"] },
+  "დალიე": { en: "drink!", match: ["drink"] },
+  "იძინე": { en: "sleep!", match: ["sleep"] },
+  "სამსახურში": { en: "to work, at work", match: ["work"] },
+  "წახვიდე": { en: "(don't) go", match: ["go"] },
+  "წავიდა": { en: "(he, she) went", match: ["went"] },
+  "თქვა": { en: "(he, she) said", match: ["said"] },
+  "ნერვიულობდა": { en: "(he, she) was worried", match: ["was", "worried"] },
+  "ერთმა": { en: "one, a (doing something)", match: ["a"] },
+  "კაცმა": { en: "a man (doing something)", match: ["a man"] },
+  "საფულეა": { en: "is a wallet", match: ["wallet"] },
+  "მარიამმა": { en: "Mariam (doing something)", match: ["mariam"] },
+});

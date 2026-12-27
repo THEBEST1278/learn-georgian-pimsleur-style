@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 856 recorded so far.
+For a man: these are the forms a man says. 0 of 872 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1046,3 +1046,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d33f6a8648` | წიგნი | ts'ig-ni | example for წ: a book |  |
 | `234ff0a0ea` | ყარ | q'ar | name of ყ (letter) |  |
 | `8c63d5e1da` | ყავა | q'a-va | example for ყ: coffee |  |
+
+## Short texts
+
+| File name | Georgian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e8b70299b6` | ღიაა | ghi-a-a | Signs in town: Open |  |
+| `4e6c2ceaea` | დღეს დაკეტილია | dghes da-k'e-t'i-li-a | Signs in town: Closed today |  |
+| `13afc81ba3` | გასასვლელი | ga-sasv-le-li | Signs in town: Exit |  |
+| `d4975d750a` | ტუალეტი | t'u-a-le-t'i | Signs in town: Toilet |  |
+| `a064e16357` | აფთიაქი | ap-ti-a-ki | Signs in town: Pharmacy |  |
+| `eeae230edb` | სალამი! ბოდიში, მაგვიანდება. | sa-la-mi! bo-di-shi, ma-gvi-an-de-ba. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `c964656823` | ძალიან წვიმს. | dza-li-an ts'vims. | A friend who's late: It's raining a lot. |  |
+| `242891121d` | ავტობუსში ვარ. | av-t'o-bus-shi var. | A friend who's late: I'm on the bus. |  |
+| `909e15070a` | ათ წუთში კაფეში ვიქნები. | at ts'ut-shi k'a-pe-shi vik-ne-bi. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `c92cdadeef` | ძალიან მშია! დროებით! | dza-li-an mshi-a! dro-e-bit! | A friend who's late: I'm very hungry! See you soon! |  |
+| `0fd45c9631` | ერთ დღეს მარიამი ბაზარში წავიდა. | ert dghes ma-ri-a-mi ba-zar-shi ts'a-vi-da. | The lost wallet: One day Mariam went to the market. |  |
+| `cebeb91edb` | უცებ თქვა: "სად არის ჩემი საფულე?" | u-tseb tkva: "sad a-ris che-mi sa-pu-le?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `55086c505a` | ძალიან ნერვიულობდა. | dza-li-an ner-vi-u-lob-da. | The lost wallet: She was very worried. |  |
+| `ac0ce51603` | ერთმა კაცმა თქვა: "ეს თქვენი საფულეა?" | er-tma k'ats-ma tkva: "es tkve-ni sa-pu-le-a?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `708e524305` | "დიახ! გმადლობთ!" თქვა მარიამმა. | "di-akh! gma-dlobt!" tkva ma-ri-am-ma. | The lost wallet: “Yes! Thank you!” said Mariam. |  |
+| `ddd9eed767` | ბოლოს ბედნიერი იყო. "მადლობა ღმერთს!" | bo-los bed-ni-e-ri i-q'o. "ma-dlo-ba ghmerts!" | The lost wallet: In the end she was happy. “Thank God!” |  |

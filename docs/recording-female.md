@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 856 recorded so far.
+For a woman: these are the forms a woman says. 0 of 887 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1046,3 +1046,39 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d33f6a8648` | წიგნი | ts'ig-ni | example for წ: a book |  |
 | `234ff0a0ea` | ყარ | q'ar | name of ყ (letter) |  |
 | `8c63d5e1da` | ყავა | q'a-va | example for ყ: coffee |  |
+
+## Short texts
+
+| File name | Georgian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e8b70299b6` | ღიაა | ghi-a-a | Signs in town: Open |  |
+| `4e6c2ceaea` | დღეს დაკეტილია | dghes da-k'e-t'i-li-a | Signs in town: Closed today |  |
+| `13afc81ba3` | გასასვლელი | ga-sasv-le-li | Signs in town: Exit |  |
+| `d4975d750a` | ტუალეტი | t'u-a-le-t'i | Signs in town: Toilet |  |
+| `a064e16357` | აფთიაქი | ap-ti-a-ki | Signs in town: Pharmacy |  |
+| `a4820f6526` | გამარჯობა! მე მქვია ნინო. | ga-mar-jo-ba! me mkvi-a ni-no. | Nino introduces herself: Hello! My name is Nino. |  |
+| `c545472758` | თბილისში ვცხოვრობ. | tbi-lis-shi vtskho-vrob. | Nino introduces herself: I live in Tbilisi. |  |
+| `6a13cbf5f3` | ოცდაათი წლის ვარ და მასწავლებელი ვარ. | ots-da-a-ti ts'lis var da mas-ts'a-vle-be-li var. | Nino introduces herself: I'm thirty, and I'm a teacher. |  |
+| `c993055562` | დაოჯახებული ვარ და ორი შვილი მყავს. | da-o-ja-khe-bu-li var da o-ri shvi-li mq'avs. | Nino introduces herself: I'm married and I have two children. |  |
+| `1996d880f9` | ბაზარში წადი, თუ შეიძლება. | ba-zar-shi ts'a-di, tu she-i-dzle-ba. | A shopping list: Please go to the market. |  |
+| `6ec3234eb7` | პური, რძე და კვერცხი გვინდა. | p'u-ri, rdze da k'ver-tskhi gvin-da. | A shopping list: We need bread, milk and eggs. |  |
+| `8601b29cf3` | და ერთი კილო პომიდორი. | da er-ti k'i-lo p'o-mi-do-ri. | A shopping list: And a kilo of tomatoes. |  |
+| `b14b1e7546` | თევზი არ იყიდო: ძალიან ძვირია. | tev-zi ar i-q'i-do: dza-li-an dzvi-ri-a. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c97cdaf972` | გმადლობ! საღამოს გნახავ. | gma-dlob! sa-gha-mos gna-khav. | A shopping list: Thank you! See you this evening. |  |
+| `ab16fe4b8e` | სალამი! ახლა ბათუმში ვარ. | sa-la-mi! a-khla ba-tum-shi var. | A message from Batumi: Hi! I'm in Batumi now. |  |
+| `df29f360a5` | აქ პირველად ვარ და ძალიან ლამაზია. | ak p'ir-ve-lad var da dza-li-an la-ma-zi-a. | A message from Batumi: This is my first time here, and it's very beautiful. |  |
+| `2124297f2c` | გუშინ მუზეუმში წავედი. | gu-shin mu-ze-um-shi ts'a-ve-di. | A message from Batumi: Yesterday I went to the museum. |  |
+| `d3c2234784` | საჭმელი ძალიან გემრიელია და იაფია. | sach'-me-li dza-li-an gem-ri-e-li-a da i-a-pi-a. | A message from Batumi: The food is very good, and it's cheap. |  |
+| `484cf0f068` | ხვალ იწვიმებს, ამიტომ სასტუმროში დავრჩები. | khval i-ts'vi-mebs, a-mi-t'om sas-t'um-ro-shi da-vrche-bi. | A message from Batumi: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `95b7d6f422` | მენატრები! | me-na-t're-bi! | A message from Batumi: I miss you! |  |
+| `4ac82cd5a7` | გამარჯობა, საყვარელო! როგორ ხარ დღეს? | ga-mar-jo-ba, sa-q'va-re-lo! ro-gor khar dghes? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `08bcf8eba4` | დედა ამბობს, რომ სიცხე გაქვს. | de-da am-bobs, rom si-tskhe gakvs. | A message from Grandma: Your mum says you have a fever. |  |
+| `ac52870e82` | ჩაი დალიე და ბევრი იძინე. | cha-i da-li-e da be-vri i-dzi-ne. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `c737a568d3` | ხვალ სამსახურში არ წახვიდე. | khval sam-sa-khur-shi ar ts'a-khvi-de. | A message from Grandma: Don't go to work tomorrow. |  |
+| `fb3f8c5356` | მალე გამოჯანმრთელდი! ღმერთმა დაგლოცოს! | ma-le ga-mo-jan-mrtel-di! ghmer-tma da-glo-tsos! | A message from Grandma: Get well soon. God bless you! |  |
+| `0fd45c9631` | ერთ დღეს მარიამი ბაზარში წავიდა. | ert dghes ma-ri-a-mi ba-zar-shi ts'a-vi-da. | The lost wallet: One day Mariam went to the market. |  |
+| `cebeb91edb` | უცებ თქვა: "სად არის ჩემი საფულე?" | u-tseb tkva: "sad a-ris che-mi sa-pu-le?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `55086c505a` | ძალიან ნერვიულობდა. | dza-li-an ner-vi-u-lob-da. | The lost wallet: She was very worried. |  |
+| `ac0ce51603` | ერთმა კაცმა თქვა: "ეს თქვენი საფულეა?" | er-tma k'ats-ma tkva: "es tkve-ni sa-pu-le-a?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `708e524305` | "დიახ! გმადლობთ!" თქვა მარიამმა. | "di-akh! gma-dlobt!" tkva ma-ri-am-ma. | The lost wallet: “Yes! Thank you!” said Mariam. |  |
+| `ddd9eed767` | ბოლოს ბედნიერი იყო. "მადლობა ღმერთს!" | bo-los bed-ni-e-ri i-q'o. "ma-dlo-ba ghmerts!" | The lost wallet: In the end she was happy. “Thank God!” |  |
